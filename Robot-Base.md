@@ -1,2 +1,2 @@
 ## Robot Base
-This project uses a iRobot Create® 2 Programmable Robot
+This project uses one iRobot Create® 2 Programmable Robot
