@@ -80,6 +80,6 @@ SYMLINK+="realsense_r200"
 ### main.launch
 Main launch file to run the robot
 ```
-roslaunch nclml_robot robot_main.launch  
+roslaunch nclml_robot nclml_main.launch  
 ```
 Arguments launch specific functionality
