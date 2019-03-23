@@ -2,14 +2,17 @@
 ```
 sudo apt install ros-kinetic-turtlebot-teleop
 ```
-2. ### Install cartographer_ros
+
+2. ### Install [rplidar ROS package](http://wiki.ros.org/rplidar)
+
+??. ### Install cartographer_ros
 https://google-cartographer-ros.readthedocs.io/en/latest/compilation.html
 
-3. ### Install hector_exploration_planner
+??. ### Install hector_exploration_planner
 clone and build hector_nav_msgs
 clone and build hector_exploration_planner
 
-4. ### Persistent Names for USB Serial Devices
+??. ### Persistent Names for USB Serial Devices
 Step 1: Find device USB port name
 ```
 udevadm monitor
