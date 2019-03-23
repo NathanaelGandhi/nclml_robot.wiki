@@ -26,7 +26,7 @@ udevadm info -a -n /dev/ttyUSB0 | grep -E 'SUBSYSTEM|{idVendor}|{idProduct}|{ser
 ```
 Step 4: Create UDEV rules file
 ```
-sudo nano /etc/udev/rules.d/99-usb-serial.rules
+sudo nano /etc/udev/rules.d/99-nclml-robot.rules
 ```
 Step 5: Add your rule
 ```
