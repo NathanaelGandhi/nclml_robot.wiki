@@ -1,2 +1,2 @@
 ## Lidar
-This project uses the RPLidar A2. 
+This project uses one RPLidar A2. 
