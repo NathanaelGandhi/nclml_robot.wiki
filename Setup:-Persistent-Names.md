@@ -1,4 +1,4 @@
-??. ### Persistent Names for USB Serial Devices
+### Persistent Names for USB Serial Devices
 Step 1: Find device USB port name
 ```
 udevadm monitor
