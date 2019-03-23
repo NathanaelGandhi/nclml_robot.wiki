@@ -2,6 +2,11 @@
 This project uses one iRobot Create® 2 Programmable Robot
 * [ROS create_autonomy](http://wiki.ros.org/create_autonomy)
 ***
+### To manually launch the Robot Base node
+```
+roslaunch nclml_robot robot_base.launch
+```
+***
 #### Create_2 - Persistent Naming
 Follow steps in "[Setup: Persistent Names](https://github.com/NathanaelGandhi/nclml_robot/wiki/Setup:-Persistent-Names)" 
 ```
