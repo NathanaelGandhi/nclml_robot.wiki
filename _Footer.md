@@ -13,4 +13,7 @@
   |  [Manual Control](https://github.com/NathanaelGandhi/nclml_robot/wiki/Feature:-Manual-Control)
   |
 
+  |  [Persistent Names](https://github.com/NathanaelGandhi/nclml_robot/wiki/Setup:-Persistent-Names)
+  |
+
 Project by Nathanael Gandhi
