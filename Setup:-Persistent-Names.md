@@ -32,31 +32,3 @@ Step 5: Add your rule
 ```
 SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A6006B1W", SYMLINK+="um7"
 ```
-#### Create_2 - Persistent Naming
-Follow steps in "[Setup: Persistent Names](https://github.com/NathanaelGandhi/nclml_robot/wiki/Setup:-Persistent-Names)" 
-```
-SYMLINK+="create_2"
-```
-Change the device path for the robot inside the create driver yaml
-```
-rosed ca_driver default.yaml 
-```
-Modify
-```
-dev: "/dev/ttyUSB0"
-```
-to
-```
-dev: "/dev/create_2"
-```
-
-#### UM7_IMU - Persistent Naming
-Follow steps in "[Setup: Persistent Names](https://github.com/NathanaelGandhi/nclml_robot/wiki/Setup:-Persistent-Names)" 
-```
-SYMLINK+="um7"
-```
-#### RealSense_R200 - Persistent Naming
-Follow steps in "[Setup: Persistent Names](https://github.com/NathanaelGandhi/nclml_robot/wiki/Setup:-Persistent-Names)" 
-```
-SYMLINK+="realsense_r200"
-```
