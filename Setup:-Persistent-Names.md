@@ -33,7 +33,7 @@ Step 5: Add your rule
 SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A6006B1W", SYMLINK+="um7"
 ```
 #### Create_2 - Persistent Naming
-Follow steps in "Codebase > Persistent Names for USB Serial Devices" 
+Follow steps in "[Setup: Persistent Names](https://github.com/NathanaelGandhi/nclml_robot/wiki/Setup:-Persistent-Names)" 
 ```
 SYMLINK+="create_2"
 ```
@@ -49,18 +49,14 @@ to
 ```
 dev: "/dev/create_2"
 ```
-#### RPLidar_A2 - Persistent Naming
-Should have been completed in setting up ros rplidar package
-```
-/dev/rplidar
-``` 
+
 #### UM7_IMU - Persistent Naming
-Follow steps in "Codebase > Persistent Names for USB Serial Devices" 
+Follow steps in "[Setup: Persistent Names](https://github.com/NathanaelGandhi/nclml_robot/wiki/Setup:-Persistent-Names)" 
 ```
 SYMLINK+="um7"
 ```
 #### RealSense_R200 - Persistent Naming
-Follow steps in "Codebase > Persistent Names for USB Serial Devices" 
+Follow steps in "[Setup: Persistent Names](https://github.com/NathanaelGandhi/nclml_robot/wiki/Setup:-Persistent-Names)" 
 ```
 SYMLINK+="realsense_r200"
 ```
