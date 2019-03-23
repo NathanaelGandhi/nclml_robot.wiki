@@ -28,7 +28,8 @@ Step 4: Create UDEV rules file
 ```
 sudo nano /etc/udev/rules.d/99-nclml-robot.rules
 ```
-This step can be substituted for adding the rules to scripts/include/99-nclml-robot.rules and running
+OR
+adding the rules to scripts/include/99-nclml-robot.rules and running
 ```
 roscd nclml_robot
 ./scripts/create_udev_rules.sh
