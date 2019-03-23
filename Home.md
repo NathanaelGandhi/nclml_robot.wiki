@@ -8,7 +8,7 @@ Cartographer SLAM with Hector Exploration.
 
 ***
 
-## Running Codebase
+## Running Robot
 Main launch file to run the robot
 ```
 roslaunch nclml_robot nclml_main.launch  
