@@ -1,7 +1,7 @@
 ## Computing
 This project uses one Jetson TX1
 ***
-###Power Requirements
+### Power Requirements
 * Voltage: 
 * Current:
 * Wattage: 
