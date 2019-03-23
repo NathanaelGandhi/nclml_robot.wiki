@@ -1,9 +1,8 @@
-###
-  |  [Home](https://github.com/NathanaelGandhi/nclml_robot/wiki/home)
-  |  [Components](https://github.com/NathanaelGandhi/nclml_robot/wiki/Components)
-  |  [Setup](https://github.com/NathanaelGandhi/nclml_robot/wiki/Setup)
-  |  [Resources](https://github.com/NathanaelGandhi/nclml_robot/wiki/Resources)
-  |
+###  |  [Home](https://github.com/NathanaelGandhi/nclml_robot/wiki/home)
+###  |  [Components](https://github.com/NathanaelGandhi/nclml_robot/wiki/Components)
+###  |  [Setup](https://github.com/NathanaelGandhi/nclml_robot/wiki/Setup)
+###  |  [Resources](https://github.com/NathanaelGandhi/nclml_robot/wiki/Resources)
+###  |
 
 ####
   |  [Robot Base](https://github.com/NathanaelGandhi/nclml_robot/wiki/Component:-Robot-Base)
