@@ -28,6 +28,11 @@ Step 4: Create UDEV rules file
 ```
 sudo nano /etc/udev/rules.d/99-nclml-robot.rules
 ```
+This step can be substituted for adding the rules to scripts/include/99-nclml-robot.rules and running
+```
+roscd nclml_robot
+./scripts/create_udev_rules.sh
+```
 Step 5: Add your rule
 ```
 SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A6006B1W", SYMLINK+="um7"
