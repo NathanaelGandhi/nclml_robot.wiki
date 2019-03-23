@@ -1,4 +1,4 @@
 ### |  [Home](https://github.com/NathanaelGandhi/nclml_robot/wiki/home)  |  [Hardware](https://github.com/NathanaelGandhi/nclml_robot/wiki/Hardware)  |  [Setup](https://github.com/NathanaelGandhi/nclml_robot/wiki/Setup)  |  [Resources](https://github.com/NathanaelGandhi/nclml_robot/wiki/Resources)  |
 
-#### |  [Robot Base](https://github.com/NathanaelGandhi/nclml_robot/wiki/Robot-Base)  |  [Computing](https://github.com/NathanaelGandhi/nclml_robot/wiki/Computing)  |  [Lidar](https://github.com/NathanaelGandhi/nclml_robot/wiki/Lidar)  |  [IMU](https://github.com/NathanaelGandhi/nclml_robot/wiki/IMU)  |  [Camera](https://github.com/NathanaelGandhi/nclml_robot/wiki/Camera)  | 
+#### |  [Robot Base](https://github.com/NathanaelGandhi/nclml_robot/wiki/Components:-Robot-Base)  |  [Computing](https://github.com/NathanaelGandhi/nclml_robot/wiki/Components:-Computing)  |  [Lidar](https://github.com/NathanaelGandhi/nclml_robot/wiki/Components:-Lidar)  |  [IMU](https://github.com/NathanaelGandhi/nclml_robot/wiki/Components:-IMU)  |  [Camera](https://github.com/NathanaelGandhi/nclml_robot/wiki/Components:-Camera)  | 
 Project by Nathanael Gandhi
