@@ -1,4 +1,10 @@
 ### Persistent Names for USB Serial Devices
+
+#### Rule Layout
+```
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A6006B1W", SYMLINK+="um7"
+```
+
 Step 1: Find device USB port name
 ```
 udevadm monitor
@@ -33,8 +39,4 @@ adding the rules to scripts/include/99-nclml-robot.rules and running
 ```
 roscd nclml_robot
 ./scripts/create_udev_rules.sh
-```
-Step 5: Add your rule
-```
-SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A6006B1W", SYMLINK+="um7"
 ```
