@@ -10,11 +10,11 @@ clone and build hector_nav_msgs
 clone and build hector_exploration_planner
 
 4. ### Persistent Names for USB Serial Devices
-1. Find device USB port name
+Step 1: Find device USB port name
 ```
 udevadm monitor
 ```
-2. Plug/unplug your device and look for *"ttyUSB0"*
+Step 2: Plug/unplug your device and look for *"ttyUSB0"*
 ```
 KERNEL[59094.407544] remove   /devices/pci0000:00/0000:00:14.0/usb1/1-3/1-3.4/1-3.4:1.0/ttyUSB0/tty/ttyUSB0 (tty)
 KERNEL[59094.407631] remove   /devices/pci0000:00/0000:00:14.0/usb1/1-3/1-3.4/1-3.4:1.0/ttyUSB0 (usb-serial)
@@ -29,17 +29,17 @@ UDEV  [59094.426960] remove   /devices/pci0000:00/0000:00:14.0/usb1/1-3/1-3.4/1-
 UDEV  [59094.427408] remove   /devices/pci0000:00/0000:00:14.0/usb1/1-3/1-3.4 (usb)
 UDEV  [59094.428014] remove   /devices/pci0000:00/0000:00:14.0/usb1/1-3 (usb)
 ```
-3. Find SUBSYSTEM, idVendor, idProduct and serial of the device 
+Step 3: Find SUBSYSTEM, idVendor, idProduct and serial of the device 
 
 *Note: Change "ttyUSB0" to the device you are interested in. Udevadm info starts with the device specified by the devpath and then walks up the chain of parent devices. Therefore only use the first value output for each field.*
 ```
 udevadm info -a -n /dev/ttyUSB0 | grep -E 'SUBSYSTEM|{idVendor}|{idProduct}|{serial}'
 ```
-4. Create UDEV rules file
+Step 4: Create UDEV rules file
 ```
 sudo nano /etc/udev/rules.d/99-usb-serial.rules
 ```
-5. Add your rule
+Step 5: Add your rule
 ```
 SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A6006B1W", SYMLINK+="um7"
 ```
